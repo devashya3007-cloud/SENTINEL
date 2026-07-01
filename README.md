@@ -47,7 +47,6 @@
 - [🔐 Environment Variables](#environment-variables)
 - [☁️ Deployment](#deployment)
 - [🤝 Contributing](#contributing)
-- [📄 License](#license)
 - [👥 Team](#team)
 
 <br/>
@@ -561,14 +560,6 @@ flowchart TB
 4. Open a pull request against `main` with a clear description of the change
 
 There's no automated test suite yet — contributions that add one (`pytest` for the Python services, `vitest`/`playwright` for the frontend) are especially welcome.
-
-<br/>
-
-<a name="license"></a>
-
-## 📄 License
-
-No `LICENSE` file is currently included in this repository, which by default means all rights are reserved. If you intend for ASTRA to be used, modified, or distributed by others, add a `LICENSE` file — [MIT](https://choosealicense.com/licenses/mit/) and [Apache-2.0](https://choosealicense.com/licenses/apache-2.0/) are common permissive choices for projects like this.
 
 <br/>
 
